@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name" translatable="false">courses</string>
+    <string name="name_courses">name courses</string>
+    <string name="description">Краткое описание курса, которое может быть достаточно длинным, чтобы занять несколько строк.</string>
+    <string name="screen_favorite">Избранное</string>
+    <string name="screen_profile">Профиль</string>
+    <string name="main_fragment">Main</string>
+    <string name="favorite">favorite</string>
+    <string name="example">example</string>
+    <string name="search">поиск</string>
+    <string name="filter">фильтр</string>
+    <string name="no_favorites_yet">В избранном пока ничего нет</string>
+    <string name="on_default">По умолчанию</string>
+    <string name="back">back</string>
+    <string name="more_details">Подробнее</string>
+    <string name="write_to_support">Написать в поддержку</string>
+    <string name="settings">Настройки</string>
+    <string name="log_out_of_your_account">Выйти из аккаунта</string>
+    <string name="your_course">Ваши курсы</string>
+    <string name="search_courses">поиск курсов</string>
+    <string name="by_date_added">По дате добавления</string>
+    <string name="login">Вход</string>
+    <string name="email">Email</string>
+    <string name="example_gmail_com">example@gmail.com</string>
+    <string name="password">Пароль</string>
+    <string name="enter_password">Введите пароль</string>
+    <string name="login_gogle">Войти</string>
+    <string name="dont_have_an_account_register">Нету аккаунта? Регистрация</string>
+    <string name="forgot_password">Забыл пароль?</string>
+    <string name="divider">divider</string>
+    <string name="login_via_vk">Вход через ВКонтакте</string>
+    <string name="login_via_odnoklassniki">Вход через Одноклассники</string>
+    <string name="price_ascending">Цена (по возрастанию)</string>
+    <string name="price_descending">Цена (по убыванию)</string>
+    <string name="rating_ascending">Рейтинг (по возрастанию)</string>
+    <string name="rating_descending">Рейтинг (по убыванию)</string>
+    <string name="sort">Сортировка</string>
+    <string name="cansel">Отмена</string>
+    <string name="detail_courses">Детали курса</string>
+    <string name="description_courses">Описание курса:</string>
+</resources>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dark"
+    tools:context=".presentation.ui.DetailFragment">
+
+    <ImageView
+        android:id="@+id/imageViewCourseCoverDetail"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/example"
+        android:scaleType="centerCrop"
+        app:layout_constraintDimensionRatio="H,16:9"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:srcCompat="@tools:sample/backgrounds/scenic" />
+
+    <ImageButton
+        android:id="@+id/imageButtonBack"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/back"
+        app:tint="@android:color/white"
+        android:padding="8dp"
+        android:contentDescription="@string/back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:elevation="4dp"/>
+
+    <ImageButton
+        android:id="@+id/imageButtonFavoriteDetail"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/favorite"
+        android:padding="8dp"
+        android:src="@drawable/favorite"
+        app:tint="@android:color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:elevation="4dp"/>
+
+    <View
+        android:id="@+id/gradientOverlayBottomDetail"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/gradient_bottom_overlay"
+        app:layout_constraintBottom_toBottomOf="@id/imageViewCourseCoverDetail"
+        app:layout_constraintEnd_toEndOf="@id/imageViewCourseCoverDetail"
+        app:layout_constraintHeight_percent="0.4"
+        app:layout_constraintStart_toStartOf="@id/imageViewCourseCoverDetail" />
+
+    <TextView
+        android:id="@+id/textViewCourseRateOnImageDetail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginBottom="12dp"
+        android:drawablePadding="4dp"
+        android:gravity="center_vertical"
+        android:shadowColor="#80000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="2"
+        android:textAppearance="?attr/textAppearanceCaption"
+        android:textColor="@android:color/white"
+        app:drawableStartCompat="@drawable/star_fill"
+        app:drawableTint="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="@id/imageViewCourseCoverDetail"
+        app:layout_constraintStart_toStartOf="@id/imageViewCourseCoverDetail"
+        tools:text="4.9" />
+
+    <TextView
+        android:id="@+id/textViewCourseSingleDateOnImageDetail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginBottom="12dp"
+        android:shadowColor="#80000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="2"
+        android:textAppearance="?attr/textAppearanceCaption"
+        android:textColor="@android:color/white"
+        app:layout_constraintBottom_toBottomOf="@id/imageViewCourseCoverDetail"
+        app:layout_constraintStart_toEndOf="@+id/textViewCourseRateOnImageDetail"
+        tools:text="25.12.2024" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/imageViewCourseCoverDetail"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:id="@+id/textContentContainerDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/textViewCourseTitleDetail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceHeadline5"
+                android:textColor="@color/white"
+                tools:text="@string/name_courses" />
+
+            <TextView
+                android:id="@+id/textViewCoursePriceDetail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textAppearance="?attr/textAppearanceHeadline6"
+                android:textColor="@color/white"
+                tools:text="999 руб." />
+
+            <TextView
+                android:id="@+id/textViewCourseDescriptionHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textColor="@color/white"
+                android:text="@string/description_courses"
+                android:textAppearance="?attr/textAppearanceSubtitle1"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/textViewCourseDescriptionDetail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textAppearance="?attr/textAppearanceBody1"
+                android:textColor="@color/white"
+                tools:text="@string/name_courses" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
